@@ -3,6 +3,8 @@
 A sleek, responsive web application that fetches and displays stunning cosmic imagery and data directly from NASA's Astronomy Picture of the Day (APOD) API. Explore a new astronomical image or video every day, complete with professional explanations written by astronomers.
 
 ---
+**Live Demo:** [https://apod-app-kappa.vercel.app/](https://apod-app-kappa.vercel.app/)
+---
 
 ##  Features
 
