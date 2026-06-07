@@ -1,16 +1,20 @@
-# React + Vite
+#  Astronomy Picture of the Day (APOD) App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, responsive web application that fetches and displays stunning cosmic imagery and data directly from NASA's Astronomy Picture of the Day (APOD) API. Explore a new astronomical image or video every day, complete with professional explanations written by astronomers.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Features
 
-## React Compiler
+* **Daily Cosmic Updates:** Automatically fetches the latest image featured by NASA for the current day.
+* **Rich Descriptions:** Displays full titles, dates, and in-depth scientific explanations for each featured media item.
+* **Responsive UI:** Fully optimized for smooth viewing across desktops, tablets, and mobile devices.
+* **Secure API Handling:** Built with modern security practices to keep API credentials secure in production and development environments.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+##  Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+)
+* **Build Tool:** Vite
+* **API Service:** NASA Open APIs (APOD Endpoint)
